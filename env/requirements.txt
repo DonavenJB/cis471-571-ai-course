@@ -1,0 +1,5 @@
+# Core scientific Python (adjust as allowed by course rules)
+numpy
+scipy
+matplotlib
+jupyter
